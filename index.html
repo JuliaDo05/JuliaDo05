@@ -1,153 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="utf-8" />
-        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-        <meta name="description" content="" />
-        <meta name="author" content="" />
-        <title>Julia Do | GIS Portfolio</title>
-        <link rel="icon" type="image/x-icon" href="assets/favicon.ico" />
-        <!-- Font Awesome icons (free version)-->
-        <script src="https://use.fontawesome.com/releases/v6.3.0/js/all.js" crossorigin="anonymous"></script>
-        <!-- Google fonts-->
-        <link href="https://fonts.googleapis.com/css?family=Lora:400,700,400italic,700italic" rel="stylesheet" type="text/css" />
-        <link href="https://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800" rel="stylesheet" type="text/css" />
-        <!-- Core theme CSS (includes Bootstrap)-->
-        <link href="css/styles.css" rel="stylesheet" />
-    </head>
-    <body>
-        <!-- Navigation-->
-        <nav class="navbar navbar-expand-lg navbar-light" id="mainNav">
-            <div class="container px-4 px-lg-5">
-                <a class="navbar-brand" href="index.html">Julia's GIS Portfolio</a>
-                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarResponsive" aria-controls="navbarResponsive" aria-expanded="false" aria-label="Toggle navigation">
-                    Menu
-                    <i class="fas fa-bars"></i>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarResponsive">
-                    <ul class="navbar-nav ms-auto py-4 py-lg-0">
-                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="index.html">Home</a></li>
-                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="about.html">About</a></li>
-                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="post.html">Sample Post</a></li>
-                        <li class="nav-item"><a class="nav-link px-lg-3 py-3 py-lg-4" href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-            </div>
-        </nav>
-        <!-- Page Header-->
-        <header class="masthead" style="background-image: url('assets/img/home-bg.jpg')">
-            <div class="container position-relative px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <div class="col-md-10 col-lg-8 col-xl-7">
-                        <div class="site-heading">
-                            <h1>Julia Do</h1>
-                            <span class="subheading">GIS Portfolio | Temple University</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </header>
-        <!-- Main Content-->
-        <div class="container px-4 px-lg-5">
-            <div class="row gx-4 gx-lg-5 justify-content-center">
-                <div class="col-md-10 col-lg-8 col-xl-7">
-                    <!-- Post preview-->
-                    <div class="post-preview">
-                        <a href="post.html">
-                            <h2 class="post-title">Man must explore, and this is exploration at its greatest</h2>
-                            <h3 class="post-subtitle">Problems look mighty small from 150 miles up</h3>
-                        </a>
-                        <p class="post-meta">
-                            Posted by
-                            <a href="#!">Start Bootstrap</a>
-                            on September 24, 2023
-                        </p>
-                    </div>
-                    <!-- Divider-->
-                    <hr class="my-4" />
-                    <!-- Post preview-->
-                    <div class="post-preview">
-                        <a href="post.html"><h2 class="post-title">I believe every human has a finite number of heartbeats. I don't intend to waste any of mine.</h2></a>
-                        <p class="post-meta">
-                            Posted by
-                            <a href="#!">Start Bootstrap</a>
-                            on September 18, 2023
-                        </p>
-                    </div>
-                    <!-- Divider-->
-                    <hr class="my-4" />
-                    <!-- Post preview-->
-                    <div class="post-preview">
-                        <a href="post.html">
-                            <h2 class="post-title">Science has not yet mastered prophecy</h2>
-                            <h3 class="post-subtitle">We predict too much for the next year and yet far too little for the next ten.</h3>
-                        </a>
-                        <p class="post-meta">
-                            Posted by
-                            <a href="#!">Start Bootstrap</a>
-                            on August 24, 2023
-                        </p>
-                    </div>
-                    <!-- Divider-->
-                    <hr class="my-4" />
-                    <!-- Post preview-->
-                    <div class="post-preview">
-                        <a href="post.html">
-                            <h2 class="post-title">Failure is not an option</h2>
-                            <h3 class="post-subtitle">Many say exploration is part of our destiny, but it’s actually our duty to future generations.</h3>
-                        </a>
-                        <p class="post-meta">
-                            Posted by
-                            <a href="#!">Start Bootstrap</a>
-                            on July 8, 2023
-                        </p>
-                    </div>
-                    <!-- Divider-->
-                    <hr class="my-4" />
-                    <!-- Pager-->
-                    <div class="d-flex justify-content-end mb-4"><a class="btn btn-primary text-uppercase" href="#!">Older Posts →</a></div>
-                </div>
-            </div>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Julia Do's GIS portfolio at Temple University, featuring three maps and spatial analysis projects.">
+  <title>Julia Do | GIS Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <style>
+    :root { --ink:#192b40; --muted:#526275; --accent:#8d1935; --paper:#f4f6f8; --rule:#dce2e8; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--paper); color:var(--ink); font-family:system-ui,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; font-size:17px; line-height:1.65; }
+    h1,h2,h3,p { margin-top:0; }
+    h1,h2,h3 { line-height:1.2; font-family:inherit; }
+    a { color:inherit; }
+    a:focus-visible { outline:3px solid #a83250; outline-offset:4px; }
+    .wrap { width:min(1120px,calc(100% - 40px)); margin:auto; }
+    .portfolio-nav { background:white; border-bottom:1px solid var(--rule); }
+    .nav-inner { display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; padding:17px 0; }
+    .brand { font-size:19px; font-weight:750; text-decoration:none; }
+    .nav-links { display:flex; gap:20px; flex-wrap:wrap; font-size:14px; }
+    .nav-links a { text-decoration:none; font-weight:650; }
+    .nav-links a:hover { color:var(--accent); }
+    .hero { background:#23364a; background-image:linear-gradient(100deg,rgba(19,35,53,.94),rgba(19,35,53,.72)),url('assets/img/home-bg.jpg'); background-size:cover; background-position:center; color:#fff; padding:74px 0 80px; }
+    .hero h1 { font-size:clamp(46px,8vw,80px); margin:12px 0 8px; letter-spacing:-.04em; }
+    .hero .subtitle { font-size:clamp(19px,3vw,26px); margin:0 0 19px; color:#f0f3f6; }
+    .hero p:last-child { margin:0; max-width:690px; color:#e1e8ef; }
+    .eyebrow { text-transform:uppercase; font-size:12px; font-weight:750; letter-spacing:.15em; margin:0 0 12px; }
+    main { padding:46px 0 56px; }
+    .intro { max-width:790px; margin-bottom:30px; }
+    .intro h2 { font-size:32px; margin-bottom:12px; }
+    .intro p { color:var(--muted); margin:0; }
+    .project { background:#fff; border:1px solid var(--rule); border-radius:12px; margin-bottom:28px; padding:clamp(20px,4vw,40px); scroll-margin-top:20px; }
+    .project .eyebrow { color:var(--accent); }
+    .project h2 { font-size:clamp(25px,4vw,34px); margin-bottom:18px; letter-spacing:-.025em; }
+    .project-grid { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:32px; align-items:start; }
+    figure { margin:0; }
+    .map-link { display:block; border:1px solid var(--rule); border-radius:6px; overflow:hidden; background:white; }
+    .map-link img { display:block; width:100%; height:auto; }
+    .portrait { max-width:480px; margin:0 auto; }
+    figcaption { font-size:13px; color:var(--muted); margin-top:10px; line-height:1.5; }
+    .narrative { font-size:16px; margin-bottom:22px; }
+    .skills-title { font-size:16px; margin-bottom:10px; }
+    .skills { list-style:none; display:flex; flex-wrap:wrap; gap:8px; padding:0; margin:0; }
+    .skills li { background:#eef2f6; color:#33485f; border:1px solid #dce4eb; border-radius:5px; font-size:13px; padding:5px 9px; font-weight:600; }
+    .reflection { padding:28px 0 0; max-width:790px; }
+    .reflection h2 { font-size:27px; margin-bottom:12px; }
+    .reflection p { color:var(--muted); }
+    footer { border-top:1px solid var(--rule); background:white; color:var(--muted); font-size:13px; padding:25px 0; }
+    footer p { margin:0 0 4px; }
+    @media(max-width:800px) { .project-grid { grid-template-columns:1fr; gap:20px; } .hero { padding:50px 0; } .wrap { width:calc(100% - 30px); } }
+    @media(prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  </style>
+</head>
+<body id="top">
+  <nav class="portfolio-nav" aria-label="Main navigation">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top">Julia's GIS Portfolio</a>
+      <div class="nav-links"><a href="#population">Population</a><a href="#chicago">Chicago</a><a href="#food-access">Food Access</a><a href="#reflection">Reflection</a></div>
+    </div>
+  </nav>
+  <header class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Fundamentals of Geographic Information Systems · Fall 2026</p>
+      <h1>Julia Do</h1>
+      <p class="subtitle">GIS Portfolio | Temple University</p>
+      <p>Three projects showing how I used maps and spatial analysis to understand population patterns, rental activity, and access to healthy food.</p>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="intro">
+      <p class="eyebrow">Final lab report</p>
+      <h2>Selected GIS projects</h2>
+      <p>Throughout this course, I learned how to use ArcGIS Pro to turn geographic data into maps that help answer real-world questions. These three projects show different ways I used GIS to solve problems and explain the results visually.</p>
+    </section>
+    <article id="population" class="project">
+      <p class="eyebrow">01 / Lab 3 · Demographic mapping</p>
+      <h2>Hispanic population in the United States</h2>
+      <div class="project-grid">
+        <figure>
+          <a class="map-link" href="maps/hispanic-population.png" target="_blank" rel="noopener"><img src="maps/hispanic-population.png" alt="Choropleth map of Hispanic population percentages across the contiguous United States in 2010, with darker blue in several southwestern states."></a>
+          <figcaption>Figure 1. Hispanic population percentage by state, 2010. Data: U.S. Census Bureau, 2010 Census DP1. Click the map to enlarge.</figcaption>
+        </figure>
+        <div>
+          <p class="narrative">For this project, I wanted to see how the Hispanic population was distributed across the 48 contiguous states in 2010. Looking at population counts alone can be misleading because states have different total populations. I used percentages instead to compare how much of each state's population was Hispanic. The map shows that California, Texas, and New Mexico were in the highest percentage category, with New Mexico having a Hispanic population share of about 46.3%. This helped me understand why normalizing data is important when comparing different geographic areas.</p>
+          <h3 class="skills-title">GIS tools and skills</h3>
+          <ul class="skills"><li>Project</li><li>Select By Attributes</li><li>Export Features</li><li>Data normalization</li><li>Graduated colors</li><li>Natural Breaks (Jenks)</li><li>Map layout</li></ul>
         </div>
-        <!-- Footer-->
-        <footer class="border-top">
-            <div class="container px-4 px-lg-5">
-                <div class="row gx-4 gx-lg-5 justify-content-center">
-                    <div class="col-md-10 col-lg-8 col-xl-7">
-                        <ul class="list-inline text-center">
-                            <li class="list-inline-item">
-                                <a href="#!">
-                                    <span class="fa-stack fa-lg">
-                                        <i class="fas fa-circle fa-stack-2x"></i>
-                                        <i class="fab fa-twitter fa-stack-1x fa-inverse"></i>
-                                    </span>
-                                </a>
-                            </li>
-                            <li class="list-inline-item">
-                                <a href="#!">
-                                    <span class="fa-stack fa-lg">
-                                        <i class="fas fa-circle fa-stack-2x"></i>
-                                        <i class="fab fa-facebook-f fa-stack-1x fa-inverse"></i>
-                                    </span>
-                                </a>
-                            </li>
-                            <li class="list-inline-item">
-                                <a href="#!">
-                                    <span class="fa-stack fa-lg">
-                                        <i class="fas fa-circle fa-stack-2x"></i>
-                                        <i class="fab fa-github fa-stack-1x fa-inverse"></i>
-                                    </span>
-                                </a>
-                            </li>
-                        </ul>
-                        <div class="small text-center text-muted fst-italic">Copyright &copy; Your Website 2023</div>
-                    </div>
-                </div>
-            </div>
-        </footer>
-        <!-- Bootstrap core JS-->
-        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
-        <!-- Core theme JS-->
-        <script src="js/scripts.js"></script>
-    </body>
+      </div>
+    </article>
+    <article id="chicago" class="project">
+      <p class="eyebrow">02 / Lab 4 · Urban spatial analysis</p>
+      <h2>Airbnb review density in Chicago</h2>
+      <div class="project-grid">
+        <figure class="portrait">
+          <a class="map-link" href="maps/chicago-airbnb.png" target="_blank" rel="noopener"><img src="maps/chicago-airbnb.png" alt="Chicago police districts shaded in blue according to Airbnb review density per square mile, with darker shades concentrated in northern and central districts."></a>
+          <figcaption>Figure 2. Airbnb reviews per square mile by police district. Data: course-provided Chicago police district and Airbnb listing data. Click the map to enlarge.</figcaption>
+        </figure>
+        <div>
+          <p class="narrative">The goal of this lab was to see whether Airbnb activity and homicide patterns were geographically similar in Chicago. I summarized Airbnb review counts by police district and calculated the density per square mile so districts of different sizes could be compared. This map shows that Airbnb review density was generally higher in northern and central Chicago. District 18 had the highest review density, while the homicide map I made for the same lab showed higher densities mostly in western and southern districts. The comparison helped me understand how GIS can reveal different urban patterns, although reviews do not measure actual bookings and the maps cannot prove that crime affects rental activity.</p>
+          <h3 class="skills-title">GIS tools and skills</h3>
+          <ul class="skills"><li>Project</li><li>Summary Statistics</li><li>Add Join</li><li>Calculate Geometry</li><li>Calculate Field</li><li>Density calculations</li><li>Choropleth mapping</li></ul>
+        </div>
+      </div>
+    </article>
+    <article id="food-access" class="project">
+      <p class="eyebrow">03 / Labs 5–6 · Public health and site selection</p>
+      <h2>Healthy food store site suitability in Philadelphia</h2>
+      <div class="project-grid">
+        <figure>
+          <a class="map-link" href="maps/philadelphia-food-access.png" target="_blank" rel="noopener"><img src="maps/philadelphia-food-access.png" alt="Philadelphia empowerment zones outlined in black, candidate healthy food store areas in blue, and the largest recommended area near Templetown highlighted in green."></a>
+          <figcaption>Figure 3. Suitable candidate areas and the recommended location. Data: SEPTA, PhillyHealth and Philadelphia Empowerment Zones. Click the map to enlarge.</figcaption>
+        </figure>
+        <div>
+          <p class="narrative">This project focused on finding a suitable area for a new healthy food store in Philadelphia. The location had to be inside an empowerment zone, within 2,000 feet of a subway or regional rail station, and outside the 1,200-foot buffers around existing farmers' markets and healthy corner stores. I combined these requirements using buffers and overlay tools to narrow down the possible locations. I found five candidate areas, and the largest was near Templetown in North Philadelphia at about 4,049,488 square feet, or 93 acres. I recommended this area for further investigation because it met the criteria and offered the largest continuous area, although actual property availability would still need to be checked.</p>
+          <h3 class="skills-title">GIS tools and skills</h3>
+          <ul class="skills"><li>Buffer</li><li>Union</li><li>Intersect</li><li>Erase</li><li>Dissolve</li><li>Multipart To Singlepart</li><li>Calculate Geometry Attributes</li></ul>
+        </div>
+      </div>
+    </article>
+    <section id="reflection" class="reflection">
+      <p class="eyebrow">Course reflection</p>
+      <h2>What I learned</h2>
+      <p>One of the biggest things I learned in this course is that making a map is more than just displaying data. The choices I make about projections, calculations, colors, and layout affect how someone understands the information. I also learned how to break a problem into smaller steps and use GIS tools to work toward a solution. These skills can be useful in public health, especially when looking at how location affects access to resources.</p>
+    </section>
+  </main>
+  <footer><div class="wrap"><p>Julia Do · Temple University · Fundamentals of GIS · Fall 2026</p><p>Maps created in ArcGIS Pro using course datasets. Website adapted from the Start Bootstrap Clean Blog template.</p><a href="#top">Back to top</a></div></footer>
+</body>
 </html>
